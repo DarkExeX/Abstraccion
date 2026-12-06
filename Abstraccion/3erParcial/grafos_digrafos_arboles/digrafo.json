@@ -1,0 +1,31 @@
+{
+    "grafo": { "dirigido": true, "ponderado": true },
+    "vertices": [
+        { "id": 0,  "nombre": "A", "x": 90,  "y": 155 },
+        { "id": 1,  "nombre": "B", "x": 280, "y": 115 },
+        { "id": 2,  "nombre": "C", "x": 455, "y": 175 },
+        { "id": 3,  "nombre": "D", "x": 670, "y": 115 },
+        { "id": 4,  "nombre": "E", "x": 150, "y": 320 },
+        { "id": 5,  "nombre": "F", "x": 340, "y": 265 },
+        { "id": 6,  "nombre": "G", "x": 530, "y": 335 },
+        { "id": 7,  "nombre": "H", "x": 715, "y": 290 },
+        { "id": 8,  "nombre": "I", "x": 75,  "y": 470 },
+        { "id": 9,  "nombre": "J", "x": 255, "y": 480 },
+        { "id": 10, "nombre": "K", "x": 445, "y": 455 },
+        { "id": 11, "nombre": "L", "x": 640, "y": 500 }
+    ],
+    "matriz_adyacencia_costo": [
+        [null, 4, null, null, 5, 9, null, null, null, null, null, null],
+        [null, null, 3, null, null, null, null, null, null, null, null, null],
+        [null, null, null, 5, null, null, null, null, null, null, null, null],
+        [null, null, 4, null, null, null, null, 3, null, null, null, null],
+        [null, null, null, null, null, 2, null, null, 6, null, null, null],
+        [null, 6, null, null, 3, null, 5, null, null, null, null, null],
+        [null, null, null, 6, null, null, null, 4, null, null, null, null],
+        [null, null, 8, null, null, null, 7, null, null, null, null, 5],
+        [null, null, null, null, null, null, null, null, null, 4, null, null],
+        [null, null, null, null, null, null, 9, null, null, null, 3, null],
+        [null, null, null, null, null, 6, null, null, null, null, null, 4],
+        [null, null, null, null, null, null, null, null, null, null, 6, null]
+    ]
+}
